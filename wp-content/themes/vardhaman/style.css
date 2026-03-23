@@ -47,6 +47,47 @@ body {
     /* Highlight active link */
     font-weight: bold;
 }
+.header-cta .btn {
+    margin-left: 15px;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-quote {
+    background: #333;
+    color: #fff;
+}
+
+.btn-trial {
+    background: #f04e23;
+    color: #fff;
+}
+
+.header-cta .btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .header-cta {
+        margin-top: 15px;
+    }
+}
 
 /*footer css*/
 .site-footer {

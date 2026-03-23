@@ -10,6 +10,7 @@ function custom_css_and_js()
 
     wp_enqueue_style('main-style', get_stylesheet_directory_uri() . '/style.css', array());
     wp_enqueue_style('custom-style', $uri . '/custom.css', array());
+    wp_enqueue_style('signup-style', $uri . '/signup.css', array());
 
     $jsuri = get_template_directory_uri() . '/assets/js/';
 
@@ -108,7 +109,7 @@ add_action('pre_get_posts', function ($query) {
     }
 
 });
-
+    
 
 add_filter('loop_shop_per_page', 'custom_products_per_page', 10);
 

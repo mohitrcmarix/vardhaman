@@ -8,7 +8,6 @@
 </head>
 
 <body <?php body_class(); ?>>
-
     <header class="site-header">
         <div class="logo">
             <a href="<?php echo home_url(); ?>"><?php bloginfo('name'); ?></a>
@@ -24,4 +23,19 @@
             ));
             ?>
         </nav>
+         <?php 
+         if(!is_user_logged_in()){
+         ?>
+        <div class="header-cta">
+            <a href="<?php echo esc_url(home_url('/cart/')); ?>" class="btn btn-quote">Cart</a>
+            <a href="<?php echo esc_url(home_url('/sign-in/')); ?>" class="btn btn-trial">Sign-in</a>
+        </div>
+        <?php 
+        } else
+        { ?>
+        <div class="header-cta">
+            <a href="<?php echo esc_url(home_url('/cart/')); ?>" class="btn btn-quote">Cart</a>
+            <a href="<?php echo esc_url(wp_logout_url(home_url('/'))); ?>" class="btn btn-trial">Logout</a>
+        </div>
+        <?php } ?>  
     </header>
